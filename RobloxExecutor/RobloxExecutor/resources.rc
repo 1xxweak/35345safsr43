@@ -1,0 +1,16 @@
+#include "resource.h"
+#include <windows.h>
+
+// Uncomment if you have an icon at assets/icon.ico
+// IDI_APPICON ICON "assets\\icon.ico"
+
+// Enable visual styles (comctl32 v6)
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST
+BEGIN
+"<?xml version=""1.0"" encoding=""UTF-8"" standalone=""yes""?>"
+"<assembly xmlns=""urn:schemas-microsoft-com:asm.v1"" manifestVersion=""1.0"">"
+"<dependency><dependentAssembly>"
+"<assemblyIdentity type=""win32"" name=""Microsoft.Windows.Common-Controls"" version=""6.0.0.0"" processorArchitecture=""*"" publicKeyToken=""6595b64144ccf1df"" language=""*""/>"
+"</dependentAssembly></dependency>"
+"</assembly>"
+END
